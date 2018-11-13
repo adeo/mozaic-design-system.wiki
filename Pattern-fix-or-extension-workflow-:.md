@@ -5,7 +5,11 @@ you can create a pull request.
 
 the fix can be reviewed and merged by the by a simple core team review as long as there is no breaking changes.
 
-## for breaking change modification :
+## For extensions (adding something without changing the existing) :
+
+the same [pattern submission workflow](https://github.com/adeo/design-system--styleguide/wiki/New-pattern-submission-workflow) apply, but you will need **only 1 BU's member review** on top of the core team member review.
+
+## For breaking change modification :
 
 the same [pattern submission workflow](https://github.com/adeo/design-system--styleguide/wiki/New-pattern-submission-workflow) apply
 
