@@ -3,7 +3,7 @@
 
 When we refer to the design system, we are talking about the all thing. Patterns, code, sketch files, principles and even the workflow and processes.
 
-### Pattern library :
+### Styleguide :
 > _a tool to capture, collect and share design patterns and guidelines for their usage._
 
 When we refer to the pattern library, we are talking about the documentation website. In our case, this is the static site generator powered by Gatsby and all his pages.
