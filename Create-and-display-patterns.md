@@ -1,5 +1,3 @@
-# Create and display patterns
-
 we added to markdown the ability to include react components.
 one of them is Pattern
 Patterns are a way to display living components, and the ability to show and copy the related code.
