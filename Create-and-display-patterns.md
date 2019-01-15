@@ -3,14 +3,14 @@ one of them is Pattern
 Patterns are a way to display living components, and the ability to show and copy the related code.
 You can create patterns by creating a pattern folder using the folowing structure :
 
-first create a directory where you want to create a pattern, for instance in `src/atoms/button`
+first create a directory in the `src/patterns` directory, for instance in `src/patterns/button`
 add the `--` prefix to the directory name, so gatsby will know it should not create a menu item with it.
 
-for exemple, create `src/pages/components/button/--buttonStd`
+for exemple, create `src/patterns/button/--buttonStd`
 
 then, inside, create files (html, scss, and js) using the same name, they should all follow the same `[patternName].pattern.[ext]` naming convention
 
-for exemple into `src/pages/components/button/:
+for exemple into `src/patterns/components/button/--buttonStd`:
 
 ```
 --buttonStd (directory)
@@ -29,11 +29,7 @@ order: 2
 
 ### here a standard button
 
-<pattern path="src/pages/components/atoms/--button/button"></pattern>
-
-### here another pattern
-
-<pattern path="src/pages/components/atoms/--anotherPattern/anotherPattern"></pattern>
+<pattern path="src/patterns/components/button/--buttonStd"></pattern>
 ```
 
 #### when using pattern, take in consideration the following :
