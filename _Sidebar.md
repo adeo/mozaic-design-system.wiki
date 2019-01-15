@@ -6,3 +6,4 @@
 - how to create pages and content in the pattern library :
     - [Page creation and edition](https://github.com/adeo/design-system--styleguide/wiki/pages-creation-and-edition)
     - [Create and display a pattern](https://github.com/adeo/design-system--styleguide/wiki/Create-and-display-patterns)
+    - [Other in-page components](https://github.com/adeo/design-system--styleguide/wiki/Other-in-page-components)
