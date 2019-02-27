@@ -1,9 +1,11 @@
 # PROJECT ROADMAP
 
 ## 1)  Building a minimum testable Product
+#### the expected end: `April`
+#### The expected outcome: To have 2 pilot-teams (one LMF one ADEO) being able to install and use, `as a POC`, the Design System.
 
-### CSS framework and patterns
-
+###  What's included ? 
+#### CSS framework and patterns
 the goal here is not to have a bulletproof cross browser testing or even very stable elements,
 but more to be able to test our assumptions about:
 
@@ -12,7 +14,7 @@ but more to be able to test our assumptions about:
 - things are able to play well with various technical stacks
 - things play well with existing CSS code base
 
-### design system contributing workflow
+#### design system contributing workflow
 
 we want to be able to test :
 
@@ -21,7 +23,7 @@ we want to be able to test :
 - CI and CD
 - issue and PR management
 
-### developer experience
+#### developer experience
 
 we want to be able to test that :
 
@@ -31,7 +33,7 @@ we want to be able to test that :
 - the linters are well configured
 - you can apply some configuration
 
-### styleguide
+#### styleguide
 
 we want to be able to test that :
 
@@ -42,6 +44,9 @@ we want to be able to test that :
 /!\ at this point, the design system is still considered as highly unstable !
 
 ## 2) Building a minimum viable/likable Product (MVP / MLP)
+#### the expected end: `to be defined`
+#### The expected outcome: `2 pilot-teams being able to optimize their cycle-time, design and front end development, by leveraging components straight from the design system`
+
 
 - testing and improving all the previous points
 - redefining new objectives
@@ -51,6 +56,9 @@ we want to be able to test that :
 - cross browser testing
 
 ## 3) Going to V1
+#### the expected end: `to be defined`
+#### The expected outcome: `World-wide teams being use to optimize their time by leveraging this first stable version`
+
 
 the V1 should be the first stable system.
 - testing and improving all the previous points
