@@ -44,7 +44,7 @@ we want to be able to test that :
 /!\ at this point, the design system is still considered as highly unstable !
 
 ## 2) Building a minimum viable/likable Product (MVP / MLP)
-#### the expected end: `to be defined`
+#### the expected end: `July/19`
 #### The expected outcome: `2 pilot-teams being able to optimize their cycle-time, design and front end development, by leveraging components straight from the design system`
 
 
@@ -56,7 +56,7 @@ we want to be able to test that :
 - cross browser testing
 
 ## 3) Going to V1
-#### the expected end: `to be defined`
+#### the expected end: `September/19`
 #### The expected outcome: `World-wide teams being use to optimize their time by leveraging this first stable version`
 
 
