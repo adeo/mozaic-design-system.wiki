@@ -41,7 +41,7 @@ but more to be able to test our assumptions about:~
 - ~you can find code, assets and how to easily~
 - ~it is easy for design system developers to implement~
 
-/!\ at this point, the design system is still considered as highly unstable !
+/!\ ~at this point, the design system is still considered as highly unstable !~
 
 ## ~2) Building a minimum viable/likable Product (MVP / MLP)~ `done`
 #### the expected end: `July/19
