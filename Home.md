@@ -43,17 +43,17 @@ but more to be able to test our assumptions about:~
 
 /!\ at this point, the design system is still considered as highly unstable !
 
-## ~2) Building a minimum viable/likable Product (MVP / MLP)~
-#### the expected end: `July/19`
+## ~2) Building a minimum viable/likable Product (MVP / MLP)~ `done`
+#### the expected end: `July/19
 #### The expected outcome: `2 pilot-teams being able to optimize their cycle-time, design and front end development, by leveraging components straight from the design system`
 
 
-- testing and improving all the previous points
-- redefining new objectives
-- adding the base list of components
-- make the styleguide looking great
-- rely heavily on international collaboration to test, review, implement the design system with us
-- cross browser testing
+- ~testing and improving all the previous points~
+- ~redefining new objectives~
+- ~adding the base list of components~
+- ~make the styleguide looking great~
+- ~rely heavily on international collaboration to test, review, implement the design system with us~
+- ~cross browser testing~
 
 ## 3) Going to V1 `we're here :)`
 #### the expected end: `September/19`
