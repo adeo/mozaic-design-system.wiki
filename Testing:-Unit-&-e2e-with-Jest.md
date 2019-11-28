@@ -24,13 +24,29 @@ coverageThreshold: {
 ```
 For more information checkout the [documentation](https://jestjs.io/docs/en/configuration#coveragethreshold-object)
 
-To chec
-# Mocking
+Jest offers a visual coverage report, it stores it in `.jest-coverage`
+To access it you'll have to run a web server.
+e.g `cd .jest-coverage && python -m SimpleHTTPServer 8000`
 
+# Mocking
+Knowing that Gatsby use graphql, we'll have to mock the data to be able to run complex tests. 
+You'll have to add a `beforeAll()` function.
+```
+import { StaticQuery, query } from 'gatsby'
+
+beforeEach(() => {
+ StaticQuery.mockImplementationOnce(({ render }) =>
+    render({
+      site: {
+        siteMetadata: {
+          title: `Default Starter`,
+        },
+      },
+  })
+})
+```
+
+Please checkout the [documentation](https://www.gatsbyjs.org/docs/testing-components-with-graphql/) 
 
 # Convention
-
-
-
-# Guide 
-
+We decided to create all tests under the folder `__tests__` in each component, containing `testName.test.js`
